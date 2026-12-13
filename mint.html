@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Mint — Piggy Blinders</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a class="brand" href="index.html"><img src="img/samples/0.png" alt="" />PIGGY BLINDERS</a>
+    <nav class="navlinks">
+      <a href="mint.html" class="on">Mint</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="index.html#tiers">Tiers</a>
+      <a href="index.html#how">How it works</a>
+      <a href="https://x.com/NeonroboBnb" target="_blank" rel="noopener">X ↗</a>
+    </nav>
+    <button class="btn" id="connect">Connect</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section style="border-top:0;padding-top:34px">
+    <div class="kicker">Proof-of-work mint</div>
+    <h1 style="font-size:clamp(28px,4vw,44px)">Mint your pig</h1>
+    <p class="lede">0.25 USDT in epoch 1, +0.25 every 2,000 pigs. Your browser mines the proof; the contract verifies it.</p>
+  </section>
+
+  <div style="display:grid;grid-template-columns:1.05fr .95fr;gap:22px;align-items:start" class="mintgrid">
+    <div class="panel">
+      <h2>Mint</h2>
+      <p class="sub" style="margin-bottom:14px">Up to 20 per transaction. No wallet quota.</p>
+
+      <div class="row"><span class="k">Quantity</span>
+        <span class="qty">
+          <button id="minus" aria-label="less">−</button>
+          <input id="qty" type="number" value="1" min="1" max="20" />
+          <button id="plus" aria-label="more">+</button>
+        </span>
+      </div>
+      <div class="row"><span class="k">You pay</span><span class="v" id="quote">—</span></div>
+      <div class="row"><span class="k">Epoch</span><span class="v" id="epochNow">Epoch 1 / 5</span></div>
+      <div class="row"><span class="k">Minted</span><span class="v"><span id="statMinted">—</span> / <span id="statSupply">10,000</span></span></div>
+
+      <div class="bar"><i id="barFill"></i></div>
+      <div class="barclear"><span id="barText">—</span><span>10,000 fixed</span></div>
+
+      <div class="note" id="deployNote" hidden>
+        Contract not deployed yet. This page is wired and ready — the deploy step writes the address into
+        <code>js/config.js</code>, after which every number here reads from BNB Chain. Nothing on this page is simulated.
+      </div>
+
+      <div class="note" id="wlBox" hidden style="border-style:solid;border-color:#6ed682;color:#bcf5c8">
+        <b>Whitelist free mint</b> — <span id="wlLeft">0</span> of 250 left for this wallet.
+        Proof of work still required, no USDT.
+        <div style="margin-top:10px">
+          <button class="btn" id="freeBtn" style="border-color:#6ed682;color:#bcf5c8">Free mint 1</button>
+        </div>
+      </div>
+
+      <div style="display:flex;gap:10px;margin-top:16px;flex-wrap:wrap">
+        <button class="btn solid" id="mintBtn" style="flex:1">Mint</button>
+        <button class="btn ghost" id="claimBtn" disabled title="Nothing to claim yet">Claim</button>
+      </div>
+      <div class="barclear" style="margin-top:10px">
+        <span id="mineStatus">Ready</span>
+        <span id="netStatus">BNB Chain</span>
+      </div>
+    </div>
+
+    <div>
+      <div class="panel">
+        <h2>Your wallet</h2>
+        <div class="row"><span class="k">Address</span><span class="v" id="walletshort">—</span></div>
+        <div class="row"><span class="k">Pigs owned</span><span class="v" id="owned">0</span></div>
+        <div class="row"><span class="k">Claimable</span><span class="v" id="pending">0.0000 USDT</span></div>
+      </div>
+
+      <div class="panel" style="margin-top:14px">
+        <h2 style="font-size:16px">Split, per mint</h2>
+        <div class="row"><span class="k">Holder vault</span><span class="v">60%</span></div>
+        <div class="row"><span class="k">Deployer</span><span class="v">40%</span></div>
+        <p class="sub" style="margin:10px 0 0;font-size:12px">
+          The holder share is credited to the pigs that already exist, pro-rata, and can be claimed in USDT.
+          Disclosed: the deployer can withdraw this vault with <code>claimVault()</code>; if that happens,
+          pending amounts for existing pigs reset to zero.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div>PIGGY BLINDERS · BNB Chain · 2026</div>
+    <div><a href="index.html">Home</a> · <a href="gallery.html">Gallery</a></div>
+  </footer>
+</main>
+
+<div class="toast" id="toast"></div>
+<script src="js/vendor/ethers.umd.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
