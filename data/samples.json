@@ -1,0 +1,794 @@
+[
+  {
+    "id": 0,
+    "Body": "Lime",
+    "Head": "Pear",
+    "Ears": "Tiny",
+    "Snout": "Round",
+    "Cap": "Bowler",
+    "Eyes": "Shades",
+    "Accessory": "Monocle",
+    "Outfit": "Suit",
+    "Marking": "Blush",
+    "Background": "City Night",
+    "tier": "Rare",
+    "traits": {
+      "Body": {
+        "value": "Lime",
+        "tier": "Uncommon",
+        "rarity": 9.18
+      },
+      "Head": {
+        "value": "Pear",
+        "tier": "Uncommon",
+        "rarity": 20.59
+      },
+      "Ears": {
+        "value": "Tiny",
+        "tier": "Uncommon",
+        "rarity": 22.58
+      },
+      "Snout": {
+        "value": "Round",
+        "tier": "Common",
+        "rarity": 34.48
+      },
+      "Cap": {
+        "value": "Bowler",
+        "tier": "Uncommon",
+        "rarity": 14.12
+      },
+      "Eyes": {
+        "value": "Shades",
+        "tier": "Epic",
+        "rarity": 11.11
+      },
+      "Accessory": {
+        "value": "Monocle",
+        "tier": "Epic",
+        "rarity": 11.43
+      },
+      "Outfit": {
+        "value": "Suit",
+        "tier": "Common",
+        "rarity": 28.57
+      },
+      "Marking": {
+        "value": "Blush",
+        "tier": "Uncommon",
+        "rarity": 17.14
+      },
+      "Background": {
+        "value": "City Night",
+        "tier": "Rare",
+        "rarity": 6.73
+      }
+    }
+  },
+  {
+    "id": 1,
+    "Body": "Coral",
+    "Head": "Diamond",
+    "Ears": "Pointy",
+    "Snout": "Wide",
+    "Cap": "Flat Cap",
+    "Eyes": "Normal",
+    "Accessory": "Ring",
+    "Outfit": "Suit",
+    "Marking": "Freckles",
+    "Background": "Vault Purple",
+    "tier": "Common",
+    "traits": {
+      "Body": {
+        "value": "Coral",
+        "tier": "Common",
+        "rarity": 13.27
+      },
+      "Head": {
+        "value": "Diamond",
+        "tier": "Rare",
+        "rarity": 14.71
+      },
+      "Ears": {
+        "value": "Pointy",
+        "tier": "Common",
+        "rarity": 29.03
+      },
+      "Snout": {
+        "value": "Wide",
+        "tier": "Uncommon",
+        "rarity": 24.14
+      },
+      "Cap": {
+        "value": "Flat Cap",
+        "tier": "Common",
+        "rarity": 23.53
+      },
+      "Eyes": {
+        "value": "Normal",
+        "tier": "Common",
+        "rarity": 27.78
+      },
+      "Accessory": {
+        "value": "Ring",
+        "tier": "Uncommon",
+        "rarity": 17.14
+      },
+      "Outfit": {
+        "value": "Suit",
+        "tier": "Common",
+        "rarity": 28.57
+      },
+      "Marking": {
+        "value": "Freckles",
+        "tier": "Common",
+        "rarity": 20.0
+      },
+      "Background": {
+        "value": "Vault Purple",
+        "tier": "Uncommon",
+        "rarity": 7.69
+      }
+    }
+  },
+  {
+    "id": 2,
+    "Body": "Mint",
+    "Head": "Pear",
+    "Ears": "Floppy",
+    "Snout": "Round",
+    "Cap": "Bare",
+    "Eyes": "Shades",
+    "Accessory": "Chain",
+    "Outfit": "Suit",
+    "Marking": "Patch",
+    "Background": "City Night",
+    "tier": "Uncommon",
+    "traits": {
+      "Body": {
+        "value": "Mint",
+        "tier": "Common",
+        "rarity": 12.24
+      },
+      "Head": {
+        "value": "Pear",
+        "tier": "Uncommon",
+        "rarity": 20.59
+      },
+      "Ears": {
+        "value": "Floppy",
+        "tier": "Common",
+        "rarity": 32.26
+      },
+      "Snout": {
+        "value": "Round",
+        "tier": "Common",
+        "rarity": 34.48
+      },
+      "Cap": {
+        "value": "Bare",
+        "tier": "Common",
+        "rarity": 21.18
+      },
+      "Eyes": {
+        "value": "Shades",
+        "tier": "Epic",
+        "rarity": 11.11
+      },
+      "Accessory": {
+        "value": "Chain",
+        "tier": "Common",
+        "rarity": 20.0
+      },
+      "Outfit": {
+        "value": "Suit",
+        "tier": "Common",
+        "rarity": 28.57
+      },
+      "Marking": {
+        "value": "Patch",
+        "tier": "Epic",
+        "rarity": 11.43
+      },
+      "Background": {
+        "value": "City Night",
+        "tier": "Rare",
+        "rarity": 6.73
+      }
+    }
+  },
+  {
+    "id": 3,
+    "Body": "Lime",
+    "Head": "Egg",
+    "Ears": "Tiny",
+    "Snout": "Wide",
+    "Cap": "Bare",
+    "Eyes": "Wink",
+    "Accessory": "None",
+    "Outfit": "Hoodie",
+    "Marking": "Blush",
+    "Background": "Stripes Berry",
+    "tier": "Uncommon",
+    "traits": {
+      "Body": {
+        "value": "Lime",
+        "tier": "Uncommon",
+        "rarity": 9.18
+      },
+      "Head": {
+        "value": "Egg",
+        "tier": "Common",
+        "rarity": 29.41
+      },
+      "Ears": {
+        "value": "Tiny",
+        "tier": "Uncommon",
+        "rarity": 22.58
+      },
+      "Snout": {
+        "value": "Wide",
+        "tier": "Uncommon",
+        "rarity": 24.14
+      },
+      "Cap": {
+        "value": "Bare",
+        "tier": "Common",
+        "rarity": 21.18
+      },
+      "Eyes": {
+        "value": "Wink",
+        "tier": "Uncommon",
+        "rarity": 16.67
+      },
+      "Accessory": {
+        "value": "None",
+        "tier": "Common",
+        "rarity": 28.57
+      },
+      "Outfit": {
+        "value": "Hoodie",
+        "tier": "Uncommon",
+        "rarity": 22.86
+      },
+      "Marking": {
+        "value": "Blush",
+        "tier": "Uncommon",
+        "rarity": 17.14
+      },
+      "Background": {
+        "value": "Stripes Berry",
+        "tier": "Epic",
+        "rarity": 3.85
+      }
+    }
+  },
+  {
+    "id": 4,
+    "Body": "Mint",
+    "Head": "Pear",
+    "Ears": "Pointy",
+    "Snout": "Big",
+    "Cap": "Bare",
+    "Eyes": "Angry",
+    "Accessory": "None",
+    "Outfit": "Turtleneck",
+    "Marking": "Spots",
+    "Background": "Checker Mint",
+    "tier": "Rare",
+    "traits": {
+      "Body": {
+        "value": "Mint",
+        "tier": "Common",
+        "rarity": 12.24
+      },
+      "Head": {
+        "value": "Pear",
+        "tier": "Uncommon",
+        "rarity": 20.59
+      },
+      "Ears": {
+        "value": "Pointy",
+        "tier": "Common",
+        "rarity": 29.03
+      },
+      "Snout": {
+        "value": "Big",
+        "tier": "Epic",
+        "rarity": 13.79
+      },
+      "Cap": {
+        "value": "Bare",
+        "tier": "Common",
+        "rarity": 21.18
+      },
+      "Eyes": {
+        "value": "Angry",
+        "tier": "Rare",
+        "rarity": 13.89
+      },
+      "Accessory": {
+        "value": "None",
+        "tier": "Common",
+        "rarity": 28.57
+      },
+      "Outfit": {
+        "value": "Turtleneck",
+        "tier": "Uncommon",
+        "rarity": 20.0
+      },
+      "Marking": {
+        "value": "Spots",
+        "tier": "Rare",
+        "rarity": 14.29
+      },
+      "Background": {
+        "value": "Checker Mint",
+        "tier": "Epic",
+        "rarity": 4.81
+      }
+    }
+  },
+  {
+    "id": 5,
+    "Body": "Rose",
+    "Head": "Square",
+    "Ears": "Floppy",
+    "Snout": "Small",
+    "Cap": "Bare",
+    "Eyes": "Normal",
+    "Accessory": "None",
+    "Outfit": "Suit",
+    "Marking": "Blush",
+    "Background": "Stripes Berry",
+    "tier": "Common",
+    "traits": {
+      "Body": {
+        "value": "Rose",
+        "tier": "Common",
+        "rarity": 14.29
+      },
+      "Head": {
+        "value": "Square",
+        "tier": "Common",
+        "rarity": 26.47
+      },
+      "Ears": {
+        "value": "Floppy",
+        "tier": "Common",
+        "rarity": 32.26
+      },
+      "Snout": {
+        "value": "Small",
+        "tier": "Common",
+        "rarity": 27.59
+      },
+      "Cap": {
+        "value": "Bare",
+        "tier": "Common",
+        "rarity": 21.18
+      },
+      "Eyes": {
+        "value": "Normal",
+        "tier": "Common",
+        "rarity": 27.78
+      },
+      "Accessory": {
+        "value": "None",
+        "tier": "Common",
+        "rarity": 28.57
+      },
+      "Outfit": {
+        "value": "Suit",
+        "tier": "Common",
+        "rarity": 28.57
+      },
+      "Marking": {
+        "value": "Blush",
+        "tier": "Uncommon",
+        "rarity": 17.14
+      },
+      "Background": {
+        "value": "Stripes Berry",
+        "tier": "Epic",
+        "rarity": 3.85
+      }
+    }
+  },
+  {
+    "id": 6,
+    "Body": "Mint",
+    "Head": "Diamond",
+    "Ears": "Tiny",
+    "Snout": "Small",
+    "Cap": "Bowler",
+    "Eyes": "Normal",
+    "Accessory": "Ring",
+    "Outfit": "Suit",
+    "Marking": "None",
+    "Background": "Checker Mint",
+    "tier": "Common",
+    "traits": {
+      "Body": {
+        "value": "Mint",
+        "tier": "Common",
+        "rarity": 12.24
+      },
+      "Head": {
+        "value": "Diamond",
+        "tier": "Rare",
+        "rarity": 14.71
+      },
+      "Ears": {
+        "value": "Tiny",
+        "tier": "Uncommon",
+        "rarity": 22.58
+      },
+      "Snout": {
+        "value": "Small",
+        "tier": "Common",
+        "rarity": 27.59
+      },
+      "Cap": {
+        "value": "Bowler",
+        "tier": "Uncommon",
+        "rarity": 14.12
+      },
+      "Eyes": {
+        "value": "Normal",
+        "tier": "Common",
+        "rarity": 27.78
+      },
+      "Accessory": {
+        "value": "Ring",
+        "tier": "Uncommon",
+        "rarity": 17.14
+      },
+      "Outfit": {
+        "value": "Suit",
+        "tier": "Common",
+        "rarity": 28.57
+      },
+      "Marking": {
+        "value": "None",
+        "tier": "Common",
+        "rarity": 37.14
+      },
+      "Background": {
+        "value": "Checker Mint",
+        "tier": "Epic",
+        "rarity": 4.81
+      }
+    }
+  },
+  {
+    "id": 7,
+    "Body": "Sky",
+    "Head": "Block",
+    "Ears": "Floppy",
+    "Snout": "Round",
+    "Cap": "Flat Cap",
+    "Eyes": "Sleepy",
+    "Accessory": "Chain",
+    "Outfit": "Suit",
+    "Marking": "Blush",
+    "Background": "Diamond Ice",
+    "tier": "Common",
+    "traits": {
+      "Body": {
+        "value": "Sky",
+        "tier": "Rare",
+        "rarity": 7.14
+      },
+      "Head": {
+        "value": "Block",
+        "tier": "Epic",
+        "rarity": 8.82
+      },
+      "Ears": {
+        "value": "Floppy",
+        "tier": "Common",
+        "rarity": 32.26
+      },
+      "Snout": {
+        "value": "Round",
+        "tier": "Common",
+        "rarity": 34.48
+      },
+      "Cap": {
+        "value": "Flat Cap",
+        "tier": "Common",
+        "rarity": 23.53
+      },
+      "Eyes": {
+        "value": "Sleepy",
+        "tier": "Common",
+        "rarity": 19.44
+      },
+      "Accessory": {
+        "value": "Chain",
+        "tier": "Common",
+        "rarity": 20.0
+      },
+      "Outfit": {
+        "value": "Suit",
+        "tier": "Common",
+        "rarity": 28.57
+      },
+      "Marking": {
+        "value": "Blush",
+        "tier": "Uncommon",
+        "rarity": 17.14
+      },
+      "Background": {
+        "value": "Diamond Ice",
+        "tier": "Common",
+        "rarity": 9.62
+      }
+    }
+  },
+  {
+    "id": 8,
+    "Body": "Mint",
+    "Head": "Square",
+    "Ears": "Floppy",
+    "Snout": "Wide",
+    "Cap": "Bare",
+    "Eyes": "Normal",
+    "Accessory": "Cigar",
+    "Outfit": "Suit",
+    "Marking": "None",
+    "Background": "Chain Navy",
+    "tier": "Common",
+    "traits": {
+      "Body": {
+        "value": "Mint",
+        "tier": "Common",
+        "rarity": 12.24
+      },
+      "Head": {
+        "value": "Square",
+        "tier": "Common",
+        "rarity": 26.47
+      },
+      "Ears": {
+        "value": "Floppy",
+        "tier": "Common",
+        "rarity": 32.26
+      },
+      "Snout": {
+        "value": "Wide",
+        "tier": "Uncommon",
+        "rarity": 24.14
+      },
+      "Cap": {
+        "value": "Bare",
+        "tier": "Common",
+        "rarity": 21.18
+      },
+      "Eyes": {
+        "value": "Normal",
+        "tier": "Common",
+        "rarity": 27.78
+      },
+      "Accessory": {
+        "value": "Cigar",
+        "tier": "Rare",
+        "rarity": 14.29
+      },
+      "Outfit": {
+        "value": "Suit",
+        "tier": "Common",
+        "rarity": 28.57
+      },
+      "Marking": {
+        "value": "None",
+        "tier": "Common",
+        "rarity": 37.14
+      },
+      "Background": {
+        "value": "Chain Navy",
+        "tier": "Common",
+        "rarity": 9.62
+      }
+    }
+  },
+  {
+    "id": 9,
+    "Body": "Rose",
+    "Head": "Square",
+    "Ears": "Floppy",
+    "Snout": "Big",
+    "Cap": "Bowler",
+    "Eyes": "Angry",
+    "Accessory": "None",
+    "Outfit": "Turtleneck",
+    "Marking": "None",
+    "Background": "Confetti Pop",
+    "tier": "Uncommon",
+    "traits": {
+      "Body": {
+        "value": "Rose",
+        "tier": "Common",
+        "rarity": 14.29
+      },
+      "Head": {
+        "value": "Square",
+        "tier": "Common",
+        "rarity": 26.47
+      },
+      "Ears": {
+        "value": "Floppy",
+        "tier": "Common",
+        "rarity": 32.26
+      },
+      "Snout": {
+        "value": "Big",
+        "tier": "Epic",
+        "rarity": 13.79
+      },
+      "Cap": {
+        "value": "Bowler",
+        "tier": "Uncommon",
+        "rarity": 14.12
+      },
+      "Eyes": {
+        "value": "Angry",
+        "tier": "Rare",
+        "rarity": 13.89
+      },
+      "Accessory": {
+        "value": "None",
+        "tier": "Common",
+        "rarity": 28.57
+      },
+      "Outfit": {
+        "value": "Turtleneck",
+        "tier": "Uncommon",
+        "rarity": 20.0
+      },
+      "Marking": {
+        "value": "None",
+        "tier": "Common",
+        "rarity": 37.14
+      },
+      "Background": {
+        "value": "Confetti Pop",
+        "tier": "Epic",
+        "rarity": 4.81
+      }
+    }
+  },
+  {
+    "id": 10,
+    "Body": "Mint",
+    "Head": "Square",
+    "Ears": "Pointy",
+    "Snout": "Small",
+    "Cap": "Bowler",
+    "Eyes": "Normal",
+    "Accessory": "Cigar",
+    "Outfit": "Turtleneck",
+    "Marking": "Spots",
+    "Background": "Vault Emerald",
+    "tier": "Common",
+    "traits": {
+      "Body": {
+        "value": "Mint",
+        "tier": "Common",
+        "rarity": 12.24
+      },
+      "Head": {
+        "value": "Square",
+        "tier": "Common",
+        "rarity": 26.47
+      },
+      "Ears": {
+        "value": "Pointy",
+        "tier": "Common",
+        "rarity": 29.03
+      },
+      "Snout": {
+        "value": "Small",
+        "tier": "Common",
+        "rarity": 27.59
+      },
+      "Cap": {
+        "value": "Bowler",
+        "tier": "Uncommon",
+        "rarity": 14.12
+      },
+      "Eyes": {
+        "value": "Normal",
+        "tier": "Common",
+        "rarity": 27.78
+      },
+      "Accessory": {
+        "value": "Cigar",
+        "tier": "Rare",
+        "rarity": 14.29
+      },
+      "Outfit": {
+        "value": "Turtleneck",
+        "tier": "Uncommon",
+        "rarity": 20.0
+      },
+      "Marking": {
+        "value": "Spots",
+        "tier": "Rare",
+        "rarity": 14.29
+      },
+      "Background": {
+        "value": "Vault Emerald",
+        "tier": "Uncommon",
+        "rarity": 7.69
+      }
+    }
+  },
+  {
+    "id": 11,
+    "Body": "Mint",
+    "Head": "Egg",
+    "Ears": "Pointy",
+    "Snout": "Round",
+    "Cap": "Bare",
+    "Eyes": "Normal",
+    "Accessory": "Cigar",
+    "Outfit": "Suit",
+    "Marking": "Blush",
+    "Background": "Diamond Rose",
+    "tier": "Common",
+    "traits": {
+      "Body": {
+        "value": "Mint",
+        "tier": "Common",
+        "rarity": 12.24
+      },
+      "Head": {
+        "value": "Egg",
+        "tier": "Common",
+        "rarity": 29.41
+      },
+      "Ears": {
+        "value": "Pointy",
+        "tier": "Common",
+        "rarity": 29.03
+      },
+      "Snout": {
+        "value": "Round",
+        "tier": "Common",
+        "rarity": 34.48
+      },
+      "Cap": {
+        "value": "Bare",
+        "tier": "Common",
+        "rarity": 21.18
+      },
+      "Eyes": {
+        "value": "Normal",
+        "tier": "Common",
+        "rarity": 27.78
+      },
+      "Accessory": {
+        "value": "Cigar",
+        "tier": "Rare",
+        "rarity": 14.29
+      },
+      "Outfit": {
+        "value": "Suit",
+        "tier": "Common",
+        "rarity": 28.57
+      },
+      "Marking": {
+        "value": "Blush",
+        "tier": "Uncommon",
+        "rarity": 17.14
+      },
+      "Background": {
+        "value": "Diamond Rose",
+        "tier": "Common",
+        "rarity": 9.62
+      }
+    }
+  }
+]

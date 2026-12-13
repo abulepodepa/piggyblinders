@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Gallery — Piggy Blinders</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a class="brand" href="index.html"><img src="img/samples/0.png" alt="" />PIGGY BLINDERS</a>
+    <nav class="navlinks">
+      <a href="mint.html">Mint</a>
+      <a href="gallery.html" class="on">Gallery</a>
+      <a href="index.html#tiers">Tiers</a>
+      <a href="index.html#how">How it works</a>
+      <a href="https://x.com/NeonroboBnb" target="_blank" rel="noopener">X ↗</a>
+    </nav>
+    <button class="btn" id="connect">Connect</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section style="border-top:0;padding-top:34px">
+    <div class="kicker">Sample of 12 · 10,000 total</div>
+    <h1 style="font-size:clamp(28px,4vw,44px)">The collection</h1>
+    <p class="lede">Twelve pigs from the generator, with the traits and rarity each one rolled.</p>
+  </section>
+
+  <div class="filters" id="filters">
+    <button class="chip on" data-tier="all">All</button>
+    <button class="chip" data-tier="Common">Common</button>
+    <button class="chip" data-tier="Uncommon">Uncommon</button>
+    <button class="chip" data-tier="Rare">Rare</button>
+    <button class="chip" data-tier="Epic">Epic</button>
+    <button class="chip" data-tier="Legendary">Legendary</button>
+    <button class="chip" data-tier="Mythical">Mythical</button>
+  </div>
+
+  <div class="grid" id="grid"></div>
+
+  <footer>
+    <div>PIGGY BLINDERS · BNB Chain · 2026</div>
+    <div><a href="index.html">Home</a> · <a href="mint.html">Mint</a></div>
+  </footer>
+</main>
+
+<div class="toast" id="toast"></div>
+<script src="js/config.js"></script>
+<script src="js/gallery.js"></script>
+</body>
+</html>
