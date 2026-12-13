@@ -41,6 +41,7 @@
       if ($("walletshort")) $("walletshort").textContent = short(U.address);
       document.body.classList.add("connected");
       await refresh();
+      await refreshClaimPage();
       toast("Wallet connected", "ok");
     } catch (e) {
       toast(errText(e), "err");
@@ -303,6 +304,32 @@
     }
   }
 
+  async function refreshClaimPage() {
+    const list = $("claimList");
+    if (!list) return;
+    if (!deployed()) {
+      if ($("claimHint")) $("claimHint").textContent = "Contract not deployed yet — claims open after the deploy step.";
+      return;
+    }
+    if (!U.address) {
+      if ($("claimHint")) $("claimHint").textContent = "Connect a wallet to see what it holds.";
+      return;
+    }
+    const c = contract(U.signer);
+    const ids = await ownedIds();
+    if ($("claimHint")) $("claimHint").textContent = ids.length ? "" : "This wallet holds no pigs yet.";
+    if (!ids.length) { list.innerHTML = ""; return; }
+    const pends = await Promise.all(ids.map((id) => c.pendingYield(id)));
+    let total = 0n;
+    list.innerHTML = ids.map((id, i) => {
+      total += pends[i];
+      return `<div class="row"><span class="k">#${String(id).padStart(4, "0")}</span>` +
+             `<span class="v">${(Number(pends[i]) / 1e18).toFixed(4)} USDT</span></div>`;
+    }).join("");
+    if ($("claimTotal")) $("claimTotal").textContent = (Number(total) / 1e18).toFixed(4) + " USDT";
+    if ($("claimAllBtn")) $("claimAllBtn").disabled = total === 0n;
+  }
+
   async function claim() {
     try {
       const ids = await ownedIds();
@@ -312,6 +339,7 @@
       await tx.wait();
       toast("Claimed holder yield", "ok");
       await refreshWallet();
+      await refreshClaimPage();
     } catch (e) {
       toast(errText(e), "err");
     }
@@ -321,6 +349,7 @@
     if ($("connect")) $("connect").addEventListener("click", () => (U.address ? refreshWallet() : connect()));
     if ($("mintBtn")) $("mintBtn").addEventListener("click", () => (U.address ? mine() : connect()));
     if ($("claimBtn")) $("claimBtn").addEventListener("click", claim);
+    if ($("claimAllBtn")) $("claimAllBtn").addEventListener("click", claim);
     if ($("freeBtn")) $("freeBtn").addEventListener("click", () => (U.address ? freeMint() : connect()));
 
     const qty = $("qty");
@@ -351,9 +380,10 @@
 
   document.addEventListener("DOMContentLoaded", () => {
     wire();
+    refreshClaimPage();
     if (!deployed()) renderPlaceholder();
     else { refresh(); setInterval(refresh, 20000); }
   });
 
-  window.PB = { connect, refresh, mine, claim, state: () => U.state };
+  window.PB = { connect, refresh, mine, claim, refreshClaimPage, state: () => U.state };
 })();

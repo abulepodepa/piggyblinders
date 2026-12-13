@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Claim — Piggy Blinders</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a class="brand" href="index.html"><img src="img/samples/0.png" alt="" />PIGGY BLINDERS</a>
+    <nav class="navlinks">
+      <a href="mint.html">Mint</a>
+      <a href="claim.html" class="on">Claim</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="index.html#tiers">Tiers</a>
+      <a href="https://x.com/NeonroboBnb" target="_blank" rel="noopener">X ↗</a>
+    </nav>
+    <button class="btn" id="connect">Connect</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section style="border-top:0;padding-top:34px">
+    <div class="kicker">Holder vault · 60% of every mint</div>
+    <h1 style="font-size:clamp(28px,4vw,44px)">Claim your share</h1>
+    <p class="lede">Every mint credits 60% to the pigs that already exist. Connect the wallet that holds them and claim in USDT.</p>
+  </section>
+
+  <div style="display:grid;grid-template-columns:1.1fr .9fr;gap:22px;align-items:start">
+    <div class="panel">
+      <h2>Your pigs</h2>
+      <p class="sub" style="margin-bottom:12px" id="claimHint">Connect a wallet to see what it holds.</p>
+      <div id="claimList"></div>
+      <div class="row" style="border-top:1px solid var(--line);margin-top:6px">
+        <span class="k">Claimable now</span><span class="v" id="claimTotal">0.0000 USDT</span>
+      </div>
+      <button class="btn solid" id="claimAllBtn" style="width:100%;margin-top:14px" disabled>Claim all</button>
+      <div class="barclear" style="margin-top:10px"><span id="claimStatus">Idle</span><span>Paid in USDT</span></div>
+    </div>
+
+    <div>
+      <div class="panel">
+        <h2 style="font-size:16px">How the vault works</h2>
+        <div class="row"><span class="k">Per mint to holders</span><span class="v">60%</span></div>
+        <div class="row"><span class="k">Per mint to deployer</span><span class="v">40%</span></div>
+        <div class="row"><span class="k">Credited to</span><span class="v">pigs already minted</span></div>
+        <p class="sub" style="margin:10px 0 0;font-size:12px">
+          Your share grows with every mint that happens after yours. The split is pro-rata by token,
+          so holding two pigs doubles your weight.
+        </p>
+      </div>
+      <div class="panel" style="margin-top:14px">
+        <h2 style="font-size:16px">Nothing to claim?</h2>
+        <p class="sub" style="margin:0;font-size:12px">
+          A pig starts earning from the first mint after it was created. If you minted last, wait for the
+          next mint and the number will move.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div>PIGGY BLINDERS · BNB Chain · 2026</div>
+    <div><a href="index.html">Home</a> · <a href="mint.html">Mint</a></div>
+  </footer>
+</main>
+
+<div class="toast" id="toast"></div>
+<script src="js/vendor/ethers.umd.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
