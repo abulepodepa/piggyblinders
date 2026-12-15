@@ -26,7 +26,7 @@
   <section style="border-top:0;padding-top:34px">
     <div class="kicker">Proof-of-work mint</div>
     <h1 style="font-size:clamp(28px,4vw,44px)">Mint your pig</h1>
-    <p class="lede">0.25 USDT in epoch 1, +0.25 every 2,000 pigs. Your browser mines the proof; the contract verifies it.</p>
+    <p class="lede">0.00008 ETH in epoch 1, +0.00008 every 2,000 pigs. Your browser mines the proof; the contract verifies it.</p>
   </section>
 
   <div style="display:grid;grid-template-columns:1.05fr .95fr;gap:22px;align-items:start" class="mintgrid">
@@ -50,12 +50,12 @@
 
       <div class="note" id="deployNote" hidden>
         Contract not deployed yet. This page is wired and ready — the deploy step writes the address into
-        <code>js/config.js</code>, after which every number here reads from BNB Chain. Nothing on this page is simulated.
+        <code>js/config.js</code>, after which every number here reads from Robinhood Chain. Nothing on this page is simulated.
       </div>
 
       <div class="note" id="wlBox" hidden style="border-style:solid;border-color:#6ed682;color:#bcf5c8">
         <b>Whitelist free mint</b> — <span id="wlLeft">0</span> of 250 left for this wallet.
-        Proof of work still required, no USDT.
+        Proof of work still required, no ETH.
         <div style="margin-top:10px">
           <button class="btn" id="freeBtn" style="border-color:#6ed682;color:#bcf5c8">Free mint 1</button>
         </div>
@@ -67,7 +67,7 @@
       </div>
       <div class="barclear" style="margin-top:10px">
         <span id="mineStatus">Ready</span>
-        <span id="netStatus">BNB Chain</span>
+        <span id="netStatus">Robinhood Chain</span>
       </div>
     </div>
 
@@ -76,7 +76,7 @@
         <h2>Your wallet</h2>
         <div class="row"><span class="k">Address</span><span class="v" id="walletshort">—</span></div>
         <div class="row"><span class="k">Pigs owned</span><span class="v" id="owned">0</span></div>
-        <div class="row"><span class="k">Claimable</span><span class="v" id="pending">0.0000 USDT</span></div>
+        <div class="row"><span class="k">Claimable</span><span class="v" id="pending">0.0000 ETH</span></div>
       </div>
 
       <div class="panel" style="margin-top:14px">
@@ -84,7 +84,7 @@
         <div class="row"><span class="k">Holder vault</span><span class="v">60%</span></div>
         <div class="row"><span class="k">Deployer</span><span class="v">40%</span></div>
         <p class="sub" style="margin:10px 0 0;font-size:12px">
-          The holder share is credited to the pigs that already exist, pro-rata, and can be claimed in USDT
+          The holder share is credited to the pigs that already exist, pro-rata, and can be claimed in ETH
           on the <a href="claim.html">Claim</a> page.
         </p>
       </div>
@@ -92,7 +92,7 @@
   </div>
 
   <footer>
-    <div>PIGGY BLINDERS · BNB Chain · 2026</div>
+    <div>PIGGY BLINDERS · Robinhood Chain · 2026</div>
     <div><a href="index.html">Home</a> · <a href="gallery.html">Gallery</a></div>
   </footer>
 </main>

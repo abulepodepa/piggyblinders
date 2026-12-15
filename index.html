@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Piggy Blinders — 10,000 pixel pigs on BNB Chain</title>
-<meta name="description" content="Piggy Blinders: 10,000 hand-built pixel pigs, proof-of-work minted on BNB Chain. First pig 0.50 USDT, then 1.00. 75% of every mint goes to the holder pool." />
+<title>Piggy Blinders — 10,000 pixel pigs on Robinhood Chain</title>
+<meta name="description" content="Piggy Blinders: 10,000 hand-built pixel pigs, proof-of-work minted on Robinhood Chain. First pig 0.00016 ETH, then 1.00. 75% of every mint goes to the holder pool." />
 <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
@@ -26,7 +26,7 @@
 <main class="wrap">
   <section class="hero" style="border-top:0">
     <div>
-      <div class="kicker">BNB Chain · 10,000 supply</div>
+      <div class="kicker">Robinhood Chain · 10,000 supply</div>
       <h1>10,000 PIGS.<br /><span>ONE CHAIN.</span></h1>
       <p class="lede">
         Peaky-Blinders pixel pigs — flat caps, gold chains, cigars and a vault full of BNB gold.
@@ -45,20 +45,20 @@
 
   <div class="stats">
     <div class="stat"><div class="k">Minted</div><div class="v"><span id="statMinted">—</span> <small>/ <span id="statSupply">10,000</span></small></div></div>
-    <div class="stat"><div class="k">Price now</div><div class="v"><span id="statPrice">0.25</span> <small>USDT</small></div></div>
+    <div class="stat"><div class="k">Price now</div><div class="v"><span id="statPrice">0.25</span> <small>ETH</small></div></div>
     <div class="stat"><div class="k">Holder vault</div><div class="v">60%</div></div>
     <div class="stat"><div class="k">Deployer</div><div class="v">40%</div></div>
   </div>
 
   <section id="epochs">
-    <h2>Five epochs, +0.25 each</h2>
+    <h2>Five epochs, +0.00008 ETH each</h2>
     <p class="sub">2,000 pigs per epoch. When an epoch sells out, the price steps up — it never comes back down.</p>
-    <div class="tiergrid" style="grid-template-columns:repeat(5,1fr)">
-      <div class="tier"><b style="color:#f5c21a">Epoch 1</b><span>0.25 USDT · 2,000</span></div>
-      <div class="tier"><b style="color:#f5c21a">Epoch 2</b><span>0.50 USDT · 2,000</span></div>
-      <div class="tier"><b style="color:#f5c21a">Epoch 3</b><span>0.75 USDT · 2,000</span></div>
-      <div class="tier"><b style="color:#f5c21a">Epoch 4</b><span>1.00 USDT · 2,000</span></div>
-      <div class="tier"><b style="color:#f5c21a">Epoch 5</b><span>1.25 USDT · 2,000</span></div>
+    <div class="tiergrid epochs">
+      <div class="tier"><b style="color:#f5c21a">Epoch 1</b><span>0.25 ETH · 2,000</span></div>
+      <div class="tier"><b style="color:#f5c21a">Epoch 2</b><span>0.00016 ETH · 2,000</span></div>
+      <div class="tier"><b style="color:#f5c21a">Epoch 3</b><span>0.00024 ETH · 2,000</span></div>
+      <div class="tier"><b style="color:#f5c21a">Epoch 4</b><span>0.00032 ETH · 2,000</span></div>
+      <div class="tier"><b style="color:#f5c21a">Epoch 5</b><span>0.00040 ETH · 2,000</span></div>
     </div>
   </section>
 
@@ -80,9 +80,9 @@
     <h2>How the mint works</h2>
     <p class="sub">No allowlist, no bot queue — work replaces the queue.</p>
     <div class="steps">
-      <div class="step"><div class="n">01</div><h3>Connect</h3><p>Any BNB Chain wallet. The site switches the network for you.</p></div>
+      <div class="step"><div class="n">01</div><h3>Connect</h3><p>Any Robinhood Chain wallet. The site switches the network for you.</p></div>
       <div class="step"><div class="n">02</div><h3>Mine</h3><p>Your browser searches a nonce until keccak256(you, nonce, anchor) beats the target. Usually a second or two.</p></div>
-      <div class="step"><div class="n">03</div><h3>Mint</h3><p>0.25 USDT in epoch 1, +0.25 every 2,000 pigs. Up to 20 per transaction.</p></div>
+      <div class="step"><div class="n">03</div><h3>Mint</h3><p>0.00008 ETH in epoch 1, +0.00008 every 2,000 pigs. Up to 20 per transaction.</p></div>
       <div class="step"><div class="n">04</div><h3>Earn</h3><p>60% of every mint is credited to the pigs already minted. Hold and claim any time.</p></div>
     </div>
   </section>
@@ -92,14 +92,14 @@
     <div class="steps" style="grid-template-columns:repeat(2,1fr)">
       <div class="step"><h3>Why proof of work?</h3><p>It costs a little CPU per mint, so scripts cannot drain the supply in one block. Real wallets get in first.</p></div>
       <div class="step"><h3>Where does the art live?</h3><p>10,000 PNGs, 512×512, on IPFS. tokenURI points at the metadata folder once the contract is deployed.</p></div>
-      <div class="step"><h3>What do holders earn?</h3><p>60% of every mint is split across the pigs that already exist, claimable in USDT at any time.</p></div>
-      <div class="step"><h3>Where do I claim?</h3><p>On the <a href="claim.html">Claim</a> page — connect the wallet that holds the pigs, see the pending USDT per token, and withdraw.</p></div>
+      <div class="step"><h3>What do holders earn?</h3><p>60% of every mint is split across the pigs that already exist, claimable in ETH at any time.</p></div>
+      <div class="step"><h3>Where do I claim?</h3><p>On the <a href="claim.html">Claim</a> page — connect the wallet that holds the pigs, see the pending ETH per token, and withdraw.</p></div>
       <div class="step"><h3>Is supply really fixed?</h3><p>Yes — MAX_SUPPLY 10,000 is immutable in the contract. When the last pig is mined, minting closes forever.</p></div>
     </div>
   </section>
 
   <footer>
-    <div>PIGGY BLINDERS · BNB Chain · 2026</div>
+    <div>PIGGY BLINDERS · Robinhood Chain · 2026</div>
     <div><a href="https://x.com/NeonroboBnb" target="_blank" rel="noopener">X</a> · <a href="mint.html">Mint</a> · <a href="gallery.html">Gallery</a></div>
   </footer>
 </main>

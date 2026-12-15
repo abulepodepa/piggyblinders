@@ -6,7 +6,7 @@
   const U = { address: null, provider: null, signer: null, contract: null, usdt: null, state: null, busy: false };
 
   const $ = (id) => document.getElementById(id);
-  const fmt = (wei, dp = 2) => {
+  const fmt = (wei, dp = C.CURRENCY_DP) => {
     if (wei === null || wei === undefined) return "—";
     return (Number(wei) / 1e18).toFixed(dp);
   };
@@ -35,7 +35,6 @@
       U.signer = await browser.getSigner();
       U.address = await U.signer.getAddress();
       U.contract = contract(U.signer);
-      U.usdt = new ethers.Contract(C.USDT, C.USDT_ABI, U.signer);
       const btn = $("connect");
       if (btn) { btn.textContent = short(U.address); btn.classList.add("on"); }
       if ($("walletshort")) $("walletshort").textContent = short(U.address);
@@ -78,10 +77,11 @@
     const name = decodedErrorName(e);
     const map = {
       BatchTooLarge: "Quantity must be between 1 and " + C.MAX_PER_TX,
+      WrongPayment: "Wrong ETH amount sent",
       SupplyExhausted: "Sold out — the last pigs are gone",
       WorkOverTarget: "That nonce does not solve the work — mine again",
       ProofAlreadyUsed: "That proof was already spent — mine a new one",
-      PaymentFailed: "USDT transfer failed — check balance and allowance",
+      PaymentFailed: "ETH payment failed — check balance",
       NothingToClaim: "Nothing to claim",
       NotTokenOwner: "You do not own that token",
       UnsafeRecipient: "Transfer rejected by the receiving contract",
@@ -89,7 +89,7 @@
     if (name && map[name]) return map[name];
     if (name) return name;
     const m = e.shortMessage || e.message || "";
-    if (m.includes("insufficient funds")) return "Not enough BNB for gas";
+    if (m.includes("insufficient funds")) return "Not enough ETH for gas";
     if (m.toLowerCase().includes("user rejected")) return "Cancelled in the wallet";
     return m.slice(0, 140) || "Transaction failed";
   }
@@ -110,14 +110,14 @@
     const qty = Number($("qty") ? $("qty").value : 1) || 1;
     const total = BigInt(C.PRICE_START) * BigInt(qty);
     const el = $("quote");
-    if (el) el.textContent = (Number(total) / 1e18).toFixed(2) + " USDT" + (deployed() ? "" : " · preview");
+    if (el) el.textContent = (Number(total) / 1e18).toFixed(2) + " ETH" + (deployed() ? "" : " · preview");
   }
 
   function renderPlaceholder() {
     const set = (id, v) => { const el = $(id); if (el) el.textContent = v; };
     set("statMinted", "0");
     set("statSupply", C.MAX_SUPPLY.toLocaleString());
-    set("statPrice", "0.25");
+    set("statPrice", "0.00008");
     set("barText", "0 / " + C.MAX_SUPPLY.toLocaleString());
     setQuote();
     const b = $("mintBtn");
@@ -172,7 +172,7 @@
       const price = await c.priceFor(U.address, qty);
       const bal = await c.balanceOf(U.address);
       const set = (id, v) => { const el = $(id); if (el) el.textContent = v; };
-      set("quote", fmt(price) + " USDT");
+      set("quote", fmt(price) + " ETH");
       set("owned", bal.toString());
       try {
         const q = await c.wlQuota(U.address);
@@ -184,10 +184,10 @@
       const ids = await ownedIds();
       if (ids.length) {
         const pend = await c.pendingOf(ids);
-        set("pending", fmt(pend, 4) + " USDT");
+        set("pending", fmt(pend, 6) + " ETH");
         if ($("claimBtn")) $("claimBtn").disabled = BigInt(pend) === 0n;
       } else {
-        set("pending", "0.0000 USDT");
+        set("pending", "0.000000 ETH");
       }
       const cb = $("claimBtn");
       if (cb) cb.title = ids.length ? "Claim the holder share of your pigs" : "Mint a pig first";
@@ -249,14 +249,8 @@
     const c = contract(U.signer);
     try {
       const price = await c.priceFor(U.address, qty);
-      const allowance = await U.usdt.allowance(U.address, C.CONTRACT);
-      if (allowance < price) {
-        toast("Approve USDT first…", "");
-        const txA = await U.usdt.approve(C.CONTRACT, price);
-        await txA.wait();
-      }
       toast("Minting " + qty + "…", "");
-      const tx = await c.mine(nonce, qty, { gasLimit: 900000 });
+      const tx = await c.mine(nonce, qty, { value: price, gasLimit: 900000 });
       const rc = await tx.wait();
       toast("Minted " + qty + " · " + rc.hash.slice(0, 10) + "…", "ok");
       await refresh();
@@ -329,9 +323,9 @@
     list.innerHTML = ids.map((id, i) => {
       total += pends[i];
       return `<div class="row"><span class="k">#${String(id).padStart(4, "0")}</span>` +
-             `<span class="v">${(Number(pends[i]) / 1e18).toFixed(4)} USDT</span></div>`;
+             `<span class="v">${(Number(pends[i]) / 1e18).toFixed(6)} ETH</span></div>`;
     }).join("");
-    if ($("claimTotal")) $("claimTotal").textContent = (Number(total) / 1e18).toFixed(4) + " USDT";
+    if ($("claimTotal")) $("claimTotal").textContent = (Number(total) / 1e18).toFixed(6) + " ETH";
     if ($("claimAllBtn")) {
       $("claimAllBtn").disabled = total === 0n;
       $("claimAllBtn").textContent = total === 0n ? "Nothing to claim" : "Claim all";
