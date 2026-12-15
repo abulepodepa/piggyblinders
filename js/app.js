@@ -132,7 +132,7 @@
     set("statMinted", s.supply.toLocaleString());
     set("statSupply", s.maxSupply.toLocaleString());
     set("statPrice", fmt(s.price));
-    set("epochNow", "Epoch " + (s.epoch + 1) + " / 5");
+    set("epochNow", (s.epoch + 1) + " / 5");
     const ep = $("epochBar");
     if (ep) ep.style.width = (((s.supply % s.epochSize) / s.epochSize) * 100).toFixed(1) + "%";
     if ($("barFill")) $("barFill").style.width = pct.toFixed(2) + "%";
