@@ -110,7 +110,7 @@
     const qty = Number($("qty") ? $("qty").value : 1) || 1;
     const total = BigInt(C.PRICE_START) * BigInt(qty);
     const el = $("quote");
-    if (el) el.textContent = (Number(total) / 1e18).toFixed(2) + " ETH" + (deployed() ? "" : " · preview");
+    if (el) el.textContent = (Number(total) / 1e18).toFixed(C.CURRENCY_DP) + " ETH" + (deployed() ? "" : " · preview");
   }
 
   function renderPlaceholder() {
