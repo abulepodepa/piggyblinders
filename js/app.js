@@ -120,15 +120,6 @@
     set("statPrice", "0.00008");
     set("barText", "0 / " + C.MAX_SUPPLY.toLocaleString());
     setQuote();
-    // whitelist panel is real config, labelled preview until the contract is live
-    if ($("wlBox")) {
-      $("wlBox").hidden = false;
-      if ($("wlLeft")) $("wlLeft").textContent = "250";
-      if ($("wlAddr")) $("wlAddr").textContent = "0xb75f…d9CF";
-      if ($("freeBtn")) {
-        $("freeBtn").disabled = true;
-        $("freeBtn").title = "Opens after the contract is deployed";
-      }
     }
     const b = $("mintBtn");
     if (b) { b.textContent = "Not deployed"; b.disabled = true; }
@@ -184,14 +175,6 @@
       const set = (id, v) => { const el = $(id); if (el) el.textContent = v; };
       set("quote", fmt(price) + " ETH");
       set("owned", bal.toString());
-      try {
-        const q = await c.wlQuota(U.address);
-        if ($("wlBox")) {
-          $("wlBox").hidden = BigInt(q) === 0n;
-          if ($("wlLeft")) $("wlLeft").textContent = q.toString();
-          if ($("freeBtn")) $("freeBtn").disabled = BigInt(q) === 0n;
-        }
-      } catch (_) { /* older deploys have no whitelist */ }
       const ids = await ownedIds();
       if (ids.length) {
         const pend = await c.pendingOf(ids);
@@ -271,7 +254,7 @@
     }
   }
 
-  async function freeMint() {
+  async function freeMintUnused() {
     const status = $("mineStatus");
     const c = contract(U.signer);
     U.busy = true;
