@@ -253,6 +253,37 @@
     }
   }
 
+  async function refreshClaimPage() {
+    const list = $("claimList");
+    if (!list) return;
+    const btn = $("claimAllBtn");
+    if (!deployed()) {
+      if ($("claimHint")) $("claimHint").textContent = "Contract not deployed yet — claims open after the deploy step.";
+      if (btn) { btn.textContent = "Not deployed"; btn.disabled = true; btn.title = "Deploy the contract first"; }
+      if ($("claimStatus")) $("claimStatus").textContent = "Waiting for deployment";
+      return;
+    }
+    if (!U.address) {
+      if ($("claimHint")) $("claimHint").textContent = "Connect a wallet to see what it holds.";
+      if (btn) { btn.textContent = "Connect wallet"; btn.disabled = false; btn.title = "Connect a wallet to claim"; }
+      if ($("claimStatus")) $("claimStatus").textContent = "Wallet not connected";
+      return;
+    }
+    const c = contract(U.signer);
+    const ids = await ownedIds();
+    if ($("claimHint")) $("claimHint").textContent = ids.length ? "" : "This wallet holds no pigs yet.";
+    if (!ids.length) { list.innerHTML = ""; if (btn) { btn.textContent = "Nothing to claim"; btn.disabled = true; } return; }
+    const pends = await Promise.all(ids.map((id) => c.pendingYield(id)));
+    let total = 0n;
+    list.innerHTML = ids.map((id, i) => {
+      total += pends[i];
+      return `<div class="row"><span class="k">#${String(id).padStart(4, "0")}</span>` +
+             `<span class="v">${(Number(pends[i]) / 1e18).toFixed(6)} ETH</span></div>`;
+    }).join("");
+    if ($("claimTotal")) $("claimTotal").textContent = (Number(total) / 1e18).toFixed(6) + " ETH";
+    if (btn) { btn.disabled = total === 0n; btn.textContent = total === 0n ? "Nothing to claim" : "Claim all"; }
+  }
+
   async function claim() {
     try {
       const ids = await ownedIds();
