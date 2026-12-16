@@ -120,6 +120,16 @@
     set("statPrice", "0.00008");
     set("barText", "0 / " + C.MAX_SUPPLY.toLocaleString());
     setQuote();
+    // whitelist panel is real config, labelled preview until the contract is live
+    if ($("wlBox")) {
+      $("wlBox").hidden = false;
+      if ($("wlLeft")) $("wlLeft").textContent = "250";
+      if ($("wlAddr")) $("wlAddr").textContent = "0xb75f…d9CF";
+      if ($("freeBtn")) {
+        $("freeBtn").disabled = true;
+        $("freeBtn").title = "Opens after the contract is deployed";
+      }
+    }
     const b = $("mintBtn");
     if (b) { b.textContent = "Not deployed"; b.disabled = true; }
     if ($("deployNote")) $("deployNote").hidden = false;
@@ -179,6 +189,7 @@
         if ($("wlBox")) {
           $("wlBox").hidden = BigInt(q) === 0n;
           if ($("wlLeft")) $("wlLeft").textContent = q.toString();
+          if ($("freeBtn")) $("freeBtn").disabled = BigInt(q) === 0n;
         }
       } catch (_) { /* older deploys have no whitelist */ }
       const ids = await ownedIds();
