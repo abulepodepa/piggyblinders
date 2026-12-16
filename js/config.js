@@ -8,8 +8,8 @@ const CONFIG = {
     "https://rpc.mainnet.chain.robinhood.com",
     "https://robinhood-rpc.publicnode.com",
   ],
-  EXPLORER: "https://robinhoodchain.blockscout.com",
-  OPENSEA: "",   /* fill with the collection URL once listed — the link stays hidden while empty */
+  EXPLORER: "https://robin.etherscan.io",
+  OPENSEA: "https://opensea.io/collection/piggy-blinders-943981861",
   CURRENCY: "ETH",
   CURRENCY_DP: 6,
 
