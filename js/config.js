@@ -45,9 +45,6 @@ const CONFIG = {
     "function targetDifficulty() view returns (uint256)",
     "function computeHash(address miner, uint256 nonce, bytes32 anchor) pure returns (bytes32)",
     "function mine(uint256 nonce, uint256 count) payable",
-    "function mineFree(uint256 nonce, uint256 count)",
-    "function wlQuota(address who) view returns (uint256)",
-    "function WL_ALLOCATION() view returns (uint256)",
     "function paidMinted() view returns (uint256)",
     "function pendingOf(uint256[] tokenIds) view returns (uint256)",
     "function pendingYield(uint256 tokenId) view returns (uint256)",
@@ -63,7 +60,6 @@ const CONFIG = {
     "function baseURI() view returns (string)",
     "event Mined(address indexed miner, uint256 indexed tokenId, uint256 paid, bytes32 workHash)",
     "event YieldClaimed(address indexed holder, uint256 indexed tokenId, uint256 amount)",
-    "event FreeMinted(address indexed to, uint256 count, uint256 remaining)",
     "event VaultClaimed(address indexed to, uint256 paid)",
     "event Transfer(address indexed from, address indexed to, uint256 indexed tokenId)",
     "error BatchTooLarge()",
@@ -76,7 +72,6 @@ const CONFIG = {
     "error NotTokenOwner()",
     "error NothingToClaim()",
     "error UnsafeRecipient()",
-    "error FreeQuotaExceeded()",
   ],
 };
 
