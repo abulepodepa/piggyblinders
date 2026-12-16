@@ -120,7 +120,6 @@
     set("statPrice", "0.00008");
     set("barText", "0 / " + C.MAX_SUPPLY.toLocaleString());
     setQuote();
-    }
     const b = $("mintBtn");
     if (b) { b.textContent = "Not deployed"; b.disabled = true; }
     if ($("deployNote")) $("deployNote").hidden = false;
