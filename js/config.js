@@ -12,7 +12,7 @@ const CONFIG = {
   CURRENCY: "ETH",
   CURRENCY_DP: 6,
 
-  CONTRACT: "",          /* filled by the deploy step */
+  CONTRACT: "0xd1da84b085228bbc928d93634bff64a7df1c0f92",   /* deployed on Robinhood Chain 4663 */
   MAX_SUPPLY: 10000,
   MAX_PER_TX: 20,
   PRICE_START: "80000000000000",   /* 0.00008 ETH */
