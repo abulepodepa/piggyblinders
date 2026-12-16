@@ -1,0 +1,52 @@
+{
+  "name": "Piggy Blinders #1432",
+  "description": "Piggy Blinders is a 10,000-piece pixel-art collection of Peaky-Blinders-style pigs on Robinhood Chain. Every pig is proof-of-work minted: five epochs, +0.00008 ETH each, 60% of every mint credited to the holder vault and 40% to the treasury.",
+  "image": "https://piggyblinders.surge.sh/img/tokens/1432.png",
+  "external_url": "https://piggyblinders.surge.sh",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Uncommon"
+    },
+    {
+      "trait_type": "Body",
+      "value": "Sky"
+    },
+    {
+      "trait_type": "Head",
+      "value": "Square"
+    },
+    {
+      "trait_type": "Ears",
+      "value": "Tiny"
+    },
+    {
+      "trait_type": "Snout",
+      "value": "Round"
+    },
+    {
+      "trait_type": "Cap",
+      "value": "Beret"
+    },
+    {
+      "trait_type": "Eyes",
+      "value": "Shades"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Ring"
+    },
+    {
+      "trait_type": "Outfit",
+      "value": "Turtleneck"
+    },
+    {
+      "trait_type": "Marking",
+      "value": "Blush"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Diamond Rose"
+    }
+  ]
+}
