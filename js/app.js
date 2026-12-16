@@ -338,8 +338,12 @@
 
   function renderOpenSea() {
     const slot = $("openseaSlot");
-    if (!slot || !C.OPENSEA) return;
-    slot.innerHTML = `<a href="${C.OPENSEA}" target="_blank" rel="noopener">OpenSea</a>`;
+    if (!slot) return;
+    const parts = [];
+    if (C.OPENSEA) parts.push(`<a href="${C.OPENSEA}" target="_blank" rel="noopener">OpenSea</a>`);
+    if (C.EXPLORER && C.CONTRACT)
+      parts.push(`<a href="${C.EXPLORER}/address/${C.CONTRACT}" target="_blank" rel="noopener">Explorer</a>`);
+    slot.innerHTML = parts.join(" · ");
   }
 
   document.addEventListener("DOMContentLoaded", () => {
