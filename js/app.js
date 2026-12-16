@@ -336,7 +336,14 @@
     }
   }
 
+  function renderOpenSea() {
+    const slot = $("openseaSlot");
+    if (!slot || !C.OPENSEA) return;
+    slot.innerHTML = `<a href="${C.OPENSEA}" target="_blank" rel="noopener">OpenSea</a>`;
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
+    renderOpenSea();
     wire();
     refreshClaimPage();
     if (!deployed()) renderPlaceholder();

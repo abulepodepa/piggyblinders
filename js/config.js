@@ -9,6 +9,7 @@ const CONFIG = {
     "https://robinhood-rpc.publicnode.com",
   ],
   EXPLORER: "https://explorer.mainnet.chain.robinhood.com",
+  OPENSEA: "",   /* fill with the collection URL once listed — the link stays hidden while empty */
   CURRENCY: "ETH",
   CURRENCY_DP: 6,
 
